@@ -1,0 +1,17 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { color-scheme: dark; }
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Inter, system-ui, sans-serif; background: #020617; color: #e0f2fe; overflow-x: hidden; }
+html { scroll-behavior: smooth; }
+.leaflet-container { width: 100%; height: 520px; border-radius: 28px; background: #020617; }
+.glass { background: rgba(15,23,42,.68); border: 1px solid rgba(125,211,252,.18); backdrop-filter: blur(18px); box-shadow: 0 0 40px rgba(14,165,233,.12); }
+.neon-text { text-shadow: 0 0 24px rgba(34,211,238,.7); }
+.route-pulse { animation: pulseGlow 1.8s infinite alternate; }
+@keyframes pulseGlow { from { filter: drop-shadow(0 0 2px #22d3ee); } to { filter: drop-shadow(0 0 14px #a855f7); } }
+.scanline::after { content: ''; position: absolute; inset: 0; background: linear-gradient(transparent, rgba(34,211,238,.08), transparent); animation: scan 4s linear infinite; pointer-events:none; }
+@keyframes scan { from { transform: translateY(-100%); } to { transform: translateY(100%); } }
+.truck-marker { font-size: 30px; filter: drop-shadow(0 0 12px #22d3ee); }
